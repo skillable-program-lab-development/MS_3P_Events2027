@@ -1,3 +1,5 @@
+# Exercise - Set up GitHub Copilot to work with Visual Studio Code
+
 <!--:::image type="content" source="../media/03-exercise-setup.svg" alt-text="Diagram providing an overview of the important concepts in this unit.":::-->
 ![03-exercise-setup.png](./media/03-exercise-setup.png)
 
