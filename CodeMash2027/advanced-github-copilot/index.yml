@@ -1,0 +1,68 @@
+### YamlMime:Module
+uid: learn.advanced-github-copilot
+metadata:
+  gs-content.levels: 300
+  gs-content.locale: en-us
+  gs-duration: 22
+  gs-last.refresh.date: null
+  gs-modality: module
+  gs-products:
+    - github-copilot
+    - github
+  gs-publish.locations: null
+  gs-release.date: null
+  gs-retired.data: null
+  gs-reusable: null
+  gs-roles:
+    - developer
+  gs-skills:
+    - "AI-Augmented Software Development"
+    - "Prompt Engineering"
+    - "Application Development"
+  gs-solution.area: "Cloud & AI Platforms"
+  gs-source.content: https://github.com/MicrosoftDocs/learn-pr/blob/main/learn-pr/github/advanced-github-copilot/index.yml
+  title: Using advanced GitHub Copilot features
+  description: Use advanced features of GitHub Copilot with Visual Studio Code to make changes and updates to a Python application.
+  author: abrilurena
+  ms.author: orthomas
+  ms.date: 11/11/2026
+  ms.update-cycle: 180-days
+  ms.service: github-copilot
+  ms.topic: module
+  ms.collection:
+    - github-ai-copilot
+title: Using advanced GitHub Copilot features
+summary: "Use advanced GitHub Copilot features with a Python application."
+abstract: |
+  By the end of this module, you'll be able to:
+    - Use slash commands to plan code changes, then review and implement the changes.
+    - Interact with GitHub Copilot using the Chat feature.
+    - Ask context-grounded questions about your project and use Agent to implement reviewed changes.
+prerequisites: |
+  - Basic understanding of Python, like variables and conditionals
+  - Ability to use Git and GitHub for version control
+  - Access to the GitHub Copilot service
+iconUrl: /learn/achievements/generic-badge.svg
+levels:
+  - beginner
+roles:
+- devops-engineer
+- administrator
+- developer
+- solution-architect
+- student
+products:
+  - github
+subjects:
+  - devops
+  - productivity
+units:
+- learn.advanced-github-copilot.introduction
+- learn.advanced-github-copilot.advanced-github-copilot-features
+- learn.advanced-github-copilot.exercise-setup
+- learn.advanced-github-copilot.applied-copilot-techniques
+- learn.advanced-github-copilot.exercise-update-a-web-api
+- learn.advanced-github-copilot.knowledge-check
+- learn.advanced-github-copilot.summary
+badge:
+  uid: learn.advanced-github-copilot.badge
