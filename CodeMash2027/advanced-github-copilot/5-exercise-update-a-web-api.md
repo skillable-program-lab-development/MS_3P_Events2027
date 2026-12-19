@@ -181,8 +181,8 @@ Congratulations on completing this exercise. You used GitHub Copilot to plan, im
 
 When you've finished the exercise in GitHub, return here for:
 
-> <img src="./media/Green-check-mark.png" width="16" height="16"> A quick knowledge check
-> <img src="./media/Green-check-mark.png" width="16" height="16"> A summary of what you've learned
+> <img src="./media/Green-check-mark.png" width="16" height="16"> A quick knowledge check  
+> <img src="./media/Green-check-mark.png" width="16" height="16"> A summary of what you've learned  
 > <img src="./media/Green-check-mark.png" width="16" height="16"> A badge for completing this module
 
 # Next unit: Module assessment
