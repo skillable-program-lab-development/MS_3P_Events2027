@@ -32,7 +32,7 @@ This lab takes approximately **30-45** minutes to complete.
 To complete the lab, you need:
 
 - A GitHub user account. If you don't have one, you can [create a new account](https://github.com/join).
-    >[!note] **Note**: This lab provides you with a GitHub Enterprise User Account instead of using your own account or creating a new account for this lab. Use the following details To access this account.
+    > [!note] **Note**: This lab provides you with a GitHub Enterprise User Account instead of using your own account or creating a new account for this lab. Use the following details To access this account.
     > |  |  |
     > |---|---|
     > | GitHub Enterprise URL | **++++https://github.com/enterprises/skillable-events/sso++++**<br>Select **Continue** |
