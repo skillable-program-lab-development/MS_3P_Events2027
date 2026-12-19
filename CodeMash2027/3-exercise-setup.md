@@ -18,9 +18,8 @@ The [Codespaces billing documentation](https://docs.github.com/en/billing/concep
 
   |  |  |
   |---|---|
-  | GitHub URL | **++++https://github.com/enterprises/skillable-events/sso++++**<br>Select **Continue** |
-  | User | **++++@lab.CloudPortalCredential(User1).Username++++** |
-  | Password/TAP | **++++@lab.CloudPortalCredential(User1).AccessToken++++** |
+  | GitHub URL | **https://github.com/enterprises/skillable-events/sso**<br>Select **Continue** |
+  | Credentials | Found on the Lab Client **Resources** tab |
 
 1. Open the [codespace with the preconfigured environment](https://codespaces.new/MicrosoftDocs/mslearn-advanced-copilot?azure-portal=true) in your browser.
 1. On the **Create codespace** page, review the configuration settings, then select **Create new codespace**.
