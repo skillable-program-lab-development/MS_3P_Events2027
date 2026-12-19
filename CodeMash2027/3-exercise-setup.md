@@ -14,9 +14,17 @@ First, launch the Codespaces environment, which comes preconfigured with the Git
 
 The [Codespaces billing documentation](https://docs.github.com/en/billing/concepts/product-billing/github-codespaces) describes current allowances and charges. After reviewing your account's settings, create the environment:
 
+1. Log in to the GitHub Enterprise environment using these details:
+
+  |  |  |
+  |---|---|
+  | GitHub URL | **++++https://github.com/enterprises/skillable-events/sso++++**<br>Select **Continue** |
+  | User | **++++@lab.CloudPortalCredential(User1).Username++++** |
+  | Password/TAP | **++++@lab.CloudPortalCredential(User1).AccessToken++++** |
+
 1. Open the [codespace with the preconfigured environment](https://codespaces.new/MicrosoftDocs/mslearn-advanced-copilot?azure-portal=true) in your browser.
-2. On the **Create codespace** page, review the configuration settings, then select **Create new codespace**.
-3. Wait for container setup and extension installation to finish. This process can take a few minutes.
+1. On the **Create codespace** page, review the configuration settings, then select **Create new codespace**.
+1. Wait for container setup and extension installation to finish. This process can take a few minutes.
 
 The remaining exercises take place in this development container. Use the Python environment already configured for the project rather than creating a second environment.
 
