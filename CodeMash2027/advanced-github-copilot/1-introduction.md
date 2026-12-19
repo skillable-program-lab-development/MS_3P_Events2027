@@ -2,7 +2,7 @@ Unit 1 / 7
 
 <!-- [!VIDEO https://learn-video.azurefd.net/vod/player?id=af6c0065-a7b5-4a2e-9c60-fa5a4ebf5fc1]-->
 
->[!NOTE] **Note**: For performance reasons you may wish to download this video and play it locally. By default this video plays in a muted state.
+> **Note**: For performance reasons you may wish to download this video and play it locally. By default this video plays in a muted state.
 
 https://github.com/user-attachments/assets/40e3d599-e1de-467b-8030-a449bcab13e8
 
