@@ -1,3 +1,5 @@
+Unit 2 / 7
+
 # Advanced GitHub Copilot features
 
 <!--:::image type="content" source="../media/02-advanced-github-copilot-features.svg" alt-text="Diagram providing an overview of the important concepts in this unit.":::-->
