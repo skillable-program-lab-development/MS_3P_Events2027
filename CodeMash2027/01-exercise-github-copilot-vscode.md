@@ -39,7 +39,7 @@ To complete the lab, you need:
     > | GitHub Enterprise URL | **```https://github.com/enterprises/skillable-events/sso```**<br>Select **Continue** |
     > | Credentials | On the Lab Client **Resources** tab |
 
-- Access to GitHub Copilot (requires a subscription or trial).
+- Access to GitHub Copilot (requires a subscription or trial which is included for this lab).
 - Basic programming knowledge (any language).
 - A web browser with access to the internet.
 
