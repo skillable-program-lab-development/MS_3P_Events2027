@@ -182,9 +182,9 @@ Congratulations on completing this exercise. You used GitHub Copilot to plan, im
 When you've finished the exercise in GitHub, return here for:
 
 > [!div class="checklist"]
-> * A quick knowledge check
-> * A summary of what you've learned
-> * A badge for completing this module
+> ![Green checkmark](./media/Green-check-mark.png) A quick knowledge check
+> ![Green checkmark](./media/Green-check-mark.png) A summary of what you've learned
+> ![Green checkmark](./media/Green-check-mark.png) A badge for completing this module
 
 # Next unit: Module assessment
 [Previous](https://github.com/skillable-program-lab-development/MS_3P_Events2027/blob/main/CodeMash2027/advanced-github-copilot/4-applied-copilot-techniques.md) &nbsp;&nbsp;&nbsp;&nbsp; **[Next](https://github.com/skillable-program-lab-development/MS_3P_Events2027/blob/main/CodeMash2027/advanced-github-copilot/6-knowledge-check)**
