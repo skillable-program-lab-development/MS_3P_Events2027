@@ -1,3 +1,5 @@
+Unit 3 / 7
+
 # Exercise - Set up GitHub Copilot to work with Visual Studio Code
 
 <!--:::image type="content" source="../media/03-exercise-setup.svg" alt-text="Diagram providing an overview of the important concepts in this unit.":::-->
@@ -64,3 +66,6 @@ After the previous server has stopped, run this recovery command from the reposi
 ```
 
 Use the forwarded application URL in your browser, not your own computer's `localhost:8000`. For more information, see [forwarding ports in your codespace](https://docs.github.com/en/codespaces/developing-in-a-codespace/forwarding-ports-in-your-codespace).
+
+# Next unit: Applied GitHub Copilot techniques
+[Previous](https://github.com/skillable-program-lab-development/MS_3P_Events2027/blob/main/CodeMash2027/advanced-github-copilot/2-advanced-github-copilot-features.md)  **[Next](https://github.com/skillable-program-lab-development/MS_3P_Events2027/blob/main/CodeMash2027/advanced-github-copilot/4-applied-copilot-techniques.md)**
