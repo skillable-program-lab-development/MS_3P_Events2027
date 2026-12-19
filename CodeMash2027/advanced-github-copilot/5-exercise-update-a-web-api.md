@@ -187,4 +187,4 @@ When you've finished the exercise in GitHub, return here for:
 > * A badge for completing this module
 
 # Next unit: Module assessment
-[Previous](https://github.com/skillable-program-lab-development/MS_3P_Events2027/blob/main/CodeMash2027/advanced-github-copilot/4-applied-copilot-techniques.md) &nbsp;&nbsp;&nbsp;&nbsp; **[Next](https://github.com/skillable-program-lab-development/MS_3P_Events2027/blob/main/CodeMash2027/advanced-github-copilot/6-knowledge-check.md)**
+[Previous](https://github.com/skillable-program-lab-development/MS_3P_Events2027/blob/main/CodeMash2027/advanced-github-copilot/4-applied-copilot-techniques.md) &nbsp;&nbsp;&nbsp;&nbsp; **[Next](https://github.com/skillable-program-lab-development/MS_3P_Events2027/blob/main/CodeMash2027/advanced-github-copilot/6-knowledge-check)**
