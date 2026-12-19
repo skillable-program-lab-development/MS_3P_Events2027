@@ -2,6 +2,8 @@ Unit 1 / 7
 
 > [!VIDEO https://learn-video.azurefd.net/vod/player?id=af6c0065-a7b5-4a2e-9c60-fa5a4ebf5fc1]
 
+> !VIDEO[Advanced GitHub Copilot Features](/media/AdvGitHubCopilotFeaturesOT_1795322490242_1920x1080_x.mp4)
+
 GitHub Copilot is an AI coding partner that provides autocomplete suggestions while you code. Get suggestions by typing code or interactively using natural language.
 
 Copilot analyses your file and related files, offering suggestions in your text editor. It uses context from written code and comments, and then suggests new lines or entire functions.
