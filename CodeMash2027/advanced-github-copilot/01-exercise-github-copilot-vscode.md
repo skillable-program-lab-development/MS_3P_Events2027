@@ -51,8 +51,6 @@ In this exercise, you'll learn to use GitHub Copilot through a hands-on exercise
 
 The exercise consists of the following activities:
 
-1. If you have not logged in to the provided GitHub Enterprise account open a new browser tab and navigate to **`https://github.com/enterprises/skillable-events/sso`** and then select **Continue** and provide the credentials found on the Lab Client **Resources** tab.
-
 <!--
 1. Start a web browser and navigate to the exercise page: [Set up GitHub Copilot to work with Visual Studio Code](https://learn.microsoft.com/en-us/training/modules/advanced-github-copilot/3-exercise-setup?ns-enrollment-type=learningpath&ns-enrollment-id=learn.github-copilot)
 -->
