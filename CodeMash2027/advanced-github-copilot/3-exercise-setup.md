@@ -30,7 +30,7 @@ The [Codespaces billing documentation](https://docs.github.com/en/billing/concep
 
 1. In a new browser tab open the codespace with the preconfigured environment 
 
-    ```
+    ```Copy
     https://github.com/codespaces/new/Skillable-Events/mslearn-advanced-copilot-main?azure-portal=true
     ```
     {: .copy}
@@ -78,7 +78,7 @@ The server is normally already running. Don't start a second copy on port 8000. 
 
 After the previous server has stopped, run this recovery command from the repository root in the Codespace:
 
-```bash
+```Copy
 /home/vscode/venv/bin/python -m uvicorn main:app --host 0.0.0.0 --port 8000 --reload
 ```
 {: .copy}
