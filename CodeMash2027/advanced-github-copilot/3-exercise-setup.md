@@ -31,6 +31,8 @@ The [Codespaces billing documentation](https://docs.github.com/en/billing/concep
 
     > **[https://github.com/codespaces/new/Skillable-Events/mslearn-advanced-copilot-main?azure-portal=true](https://github.com/codespaces/new/Skillable-Events/mslearn-advanced-copilot-main?azure-portal=true){:target="_blank" rel="noopener"}**
 
+    > **Note**: In the Simple Browser popout, if you see a message indicating "You are about to access a development port served by someone's codespace" navigate down the Simple Browser and select **Continue** to confirm the trust relationship.
+
 <!--
     ```
     https://github.com/codespaces/new/Skillable-Events/mslearn-advanced-copilot-main?azure-portal=true
@@ -38,6 +40,8 @@ The [Codespaces billing documentation](https://docs.github.com/en/billing/concep
 -->
 
 1. On the **Create codespace** page, review the configuration settings, then select **Create new codespace**.
+
+    > **Note**: For this lab a codespace page has been created and supplied for you
 1. Wait for container setup and extension installation to finish. This process can take a few minutes.
 
 The remaining exercises take place in this development container. Use the Python environment already configured for the project rather than creating a second environment.
