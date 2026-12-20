@@ -22,7 +22,7 @@ Follow these steps to preserve your work before removing the environment:
 3. Open that repository on GitHub and confirm that the branch contains your latest changes.
 4. Open [your Codespaces page](https://github.com/codespaces), find the codespace used for this exercise, open its three-dot menu, and select **Delete**.
 
-> [!WARNING]
+> **WARNING**
 > Deleting the codespace removes work that hasn't been pushed or otherwise backed up, including commits that exist only inside the codespace.
 
 ## References
