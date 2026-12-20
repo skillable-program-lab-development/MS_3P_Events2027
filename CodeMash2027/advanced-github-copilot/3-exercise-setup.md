@@ -73,9 +73,15 @@ The server is normally already running. Don't start a second copy on port 8000. 
 
 After the previous server has stopped, run this recovery command from the repository root in the Codespace:
 
+    <span onclick="navigator.clipboard.writeText('/home/vscode/venv/bin/python -m uvicorn main:app --host 0.0.0.0 --port 8000 --reload')" style="cursor:pointer; color:blue;">
+      /home/vscode/venv/bin/python -m uvicorn main:app --host 0.0.0.0 --port 8000 --reload
+    </span>
+
+<!--
 ```bash
 /home/vscode/venv/bin/python -m uvicorn main:app --host 0.0.0.0 --port 8000 --reload
 ```
+-->
 
 Use the forwarded application URL in your browser, not your own computer's `localhost:8000`. For more information, see [forwarding ports in your codespace](https://docs.github.com/en/codespaces/developing-in-a-codespace/forwarding-ports-in-your-codespace).
 
