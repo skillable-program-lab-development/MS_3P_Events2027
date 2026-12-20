@@ -22,7 +22,7 @@ The [Codespaces billing documentation](https://docs.github.com/en/billing/concep
 
     |  |  |
     |---|---|
-    | GitHub URL | **```https://github.com/enterprises/skillable-events/sso```**<br>**<span onclick="navigator.clipboard.writeText(this.textContent.trim())" style="cursor: pointer; color: #0969da; text-decoration: underline;" title="Copy to the Clipboard">https://github.com/enterprises/skillable-events/sso</span>**<br>Select **Continue** |
+    | GitHub URL | **```https://github.com/enterprises/skillable-events/sso```**<br>**[GitHub Enterprise SSO](https://github.com/enterprises/skillable-events/sso){:target="_blank" rel="noopener"}**<br>Select **Continue** |
     | Credentials | Found on the Lab Client **Resources** tab |
 
     <!--1. Open the [codespace with the preconfigured environment](https://codespaces.new/MicrosoftDocs/mslearn-advanced-copilot?azure-portal=true) in your browser.-->
