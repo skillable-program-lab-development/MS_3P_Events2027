@@ -17,7 +17,9 @@ The API already lists regions and returns monthly weather data for a region, cit
 
 For this exercise, use the [Codespace with the preconfigured environment](https://codespaces.new/MicrosoftDocs/mslearn-advanced-copilot?azure-portal=true) in your browser. The exercise requires an authenticated Codespaces editor in which your current account, editor version, and organization policy make the required Copilot session and Agent choice available. If a required feature isn't available, resolve that prerequisite before continuing; don't change policy settings, use unrestricted permissions, or treat an unverified workflow as equivalent.
 
-> [!IMPORTANT]
+<!-- [!IMPORTANT]-->
+> **IMPORTANT**
+>
 > Select **Agent** explicitly in the Chat view when you want it to change files. For this interactive exercise, use **Manual permissions** when it's available and permitted by your organization. Review actions that request approval and inspect all resulting changes. Manual permissions don't require confirmation for every file edit, and edits can already be saved before you select **Keep**. A prompt requesting a narrow change doesn't enforce file-access restrictions.
 
 ### Step 1: Plan and add a new route
@@ -78,7 +80,9 @@ Inline chat uses the active editor context. Don't assume that attachments to a s
 
 Region names must match the keys in the supplied dataset, including case. The expected Spain response is `["Seville"]`. A name that isn't present returns HTTP 404 with `{"detail": "Region not found"}`.
 
-> [!IMPORTANT]
+<!-- [!IMPORTANT]-->
+> **IMPORTANT**
+>
 > This project generates and caches its OpenAPI schema when `main.py` is imported. A route added below the schema-generation block might work as an HTTP endpoint but be missing from the interactive documentation. Correct the source ordering; don't edit the generated `.well-known/openapi.json`.
 
 #### Check the route manually
