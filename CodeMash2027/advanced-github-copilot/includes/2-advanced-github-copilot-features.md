@@ -51,4 +51,4 @@ In a Copilot Chat session, choose **Ask** to understand code without changing it
 Attach relevant files or output so the response is grounded in your project. Whichever agent you choose, review the result. **Agent** can make changes for you, but you still need to inspect those changes and confirm that they work.
 
 # Next unit: Exercise - Set up GitHub Copilot to work with Visual Studio Code
-[Previous](https://github.com/skillable-program-lab-development/MS_3P_Events2027/blob/main/CodeMash2027/advanced-github-copilot/1-introduction.md) &nbsp;&nbsp;&nbsp;&nbsp; **[Next](https://github.com/skillable-program-lab-development/MS_3P_Events2027/blob/main/CodeMash2027/advanced-github-copilot/3-exercise-setup.md)**
+[Previous](https://github.com/skillable-program-lab-development/MS_3P_Events2027/blob/main/CodeMash2027/advanced-github-copilot/1-introduction) &nbsp;&nbsp;&nbsp;&nbsp; **[Next](https://github.com/skillable-program-lab-development/MS_3P_Events2027/blob/main/CodeMash2027/advanced-github-copilot/3-exercise-setup)**
