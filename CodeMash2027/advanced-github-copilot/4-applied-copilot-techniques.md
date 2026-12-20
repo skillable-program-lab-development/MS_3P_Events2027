@@ -87,7 +87,9 @@ Explain the failure in the test output below. Identify the relevant code and sug
 
 If you're stuck or not getting the results you want, then you can reword the prompt or start writing code for Copilot to autocomplete.
 
-> [!NOTE]
+<!-- [!NOTE]-->
+> **NOTE**
+>
 > Copilot can use editor context and retrieve relevant project content, but opening files doesn't guarantee that all their contents are included. Check the supplied context and confirm generated claims against your source.
 
 # Next unit: Exercise - Update a web API with GitHub Copilot
