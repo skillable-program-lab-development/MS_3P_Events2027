@@ -15,7 +15,7 @@ An API acts as the intermediary that allows different applications to communicat
 
 The API already lists regions and returns monthly weather data for a region, city, and month. Add `GET /regions/{region}` to return a JSON array of the cities available for that region. For the supplied dataset, `GET /regions/Spain` should return `["Seville"]`. Preserve the existing endpoints, including the monthly weather endpoint.
 
-For this exercise, use the [Codespace with the preconfigured environment](https://codespaces.new/MicrosoftDocs/mslearn-advanced-copilot?azure-portal=true) in your browser. The exercise requires an authenticated Codespaces editor in which your current account, editor version, and organization policy make the required Copilot session and Agent choice available. If a required feature isn't available, resolve that prerequisite before continuing; don't change policy settings, use unrestricted permissions, or treat an unverified workflow as equivalent.
+For this exercise, use the [Codespace with the preconfigured environment](https://github.com/codespaces/new/Skillable-Events/mslearn-advanced-copilot-main?azure-portal=true) in your browser. The exercise requires an authenticated Codespaces editor in which your current account, editor version, and organization policy make the required Copilot session and Agent choice available. If a required feature isn't available, resolve that prerequisite before continuing; don't change policy settings, use unrestricted permissions, or treat an unverified workflow as equivalent.
 
 <!-- [!IMPORTANT]-->
 > **IMPORTANT**
@@ -30,6 +30,7 @@ For this exercise, use the [Codespace with the preconfigured environment](https:
    Explain how the existing routes use the weather data and identify the current
    tests. Confirm which cities the Spain entry contains. Don't change files.
    ```
+   {: .copy}
 
 2. Compare the explanation with the attached files. In the same Copilot session, enter this planning request:
 
@@ -42,6 +43,7 @@ For this exercise, use the [Codespace with the preconfigured environment](https:
    route and a regression test for the existing monthly weather response.
    Propose the changes without implementing them.
    ```
+   {: .copy}
 
    Review the plan and submit feedback if it doesn't meet these requirements.
    Select **Approve Plan Only**. Don't select **Implement Plan** in this
@@ -53,6 +55,7 @@ For this exercise, use the [Codespace with the preconfigured environment](https:
    ```python
    from fastapi import FastAPI, HTTPException
    ```
+   {: .copy}
 
 4. Locate the existing region-list route (`GET /regions`) and the `# Generate the OpenAPI schema:` block. The new route must be after the region-list route and before that schema-generation block.
 5. Place the cursor at the required insertion point. Open inline chat with **Ctrl+I** on Windows or **Command+I** on macOS, and use this natural-language prompt:
@@ -65,6 +68,7 @@ For this exercise, use the [Codespace with the preconfigured environment](https:
    the dataset's case-sensitive names. Place the new route before the block
    that generates the OpenAPI schema.
    ```
+   {: .copy}
 
 6. Review the proposed edit before retaining it. Confirm that it uses the existing `app` and loaded `data`, doesn't reload the fixture or create another application, and adds or replaces this route only once:
 
@@ -75,6 +79,7 @@ For this exercise, use the [Codespace with the preconfigured environment](https:
            raise HTTPException(status_code=404, detail="Region not found")
        return list(data[region].keys())
    ```
+   {: .copy}
 
 Inline chat uses the active editor context. Don't assume that attachments to a separate Chat request are also attached to inline chat. If the edit needs more context, continue in the Chat view with the relevant files attached and select **Agent**.
 
@@ -112,6 +117,7 @@ in /openapi.json. Also verify that GET /regions/Spain/Seville/January still
 returns HTTP 200 with exactly {"high": 61, "low": 41}. Don't change the fixture
 or weaken assertions to make tests pass.
 ```
+{: .copy}
 
 Review the result and retain the existing imports, `TestClient`, `client`, and tests. The following five tests are a suitable addition:
 
@@ -144,12 +150,14 @@ def test_monthly_weather_preserved():
     assert response.status_code == 200
     assert response.json() == {"high": 61, "low": 41}
 ```
+{: .copy}
 
 Run the suite from the repository root in the Codespace:
 
 ```bash
 /home/vscode/venv/bin/python -m pytest -q
 ```
+{: .copy}
 
 If your copy has the two existing tests, these five additions should bring the total to seven passing tests. Keep any additional tests supplied by a newer template. A passing count alone isn't sufficient: review the assertions and confirm that the original monthly weather behavior is still covered. If your template already has equivalent monthly weather coverage, keep that test instead of adding a duplicate and use the actual test count.
 
@@ -161,6 +169,7 @@ If a test fails, give Copilot the failing test, actual output, and expected resu
 The fixture's Spain entry contains only Seville. Correct the city-list test to
 expect exactly ["Seville"]. Preserve the fixture and the endpoint contract.
 ```
+{: .copy}
 
 ### Step 3: Use Agent to update the project documentation
 
@@ -176,6 +185,7 @@ expect exactly ["Seville"]. Preserve the fixture and the endpoint contract.
    for running the existing tests. Don't change source code, dependencies, or the
    container configuration.
    ```
+   {: .copy}
 
 4. Review the README diff and every other changed or untracked file in Source Control. Correct unsupported claims and changes outside the requested scope. The narrow prompt isn't an access control, and the Agent's changed-files list might omit changes made through terminal commands.
 5. Confirm that the documented test command works in the configured environment. Verify that the README describes the existing automatic Uvicorn startup and doesn't instruct readers to start a duplicate server. If it includes a manual recovery command, it must first tell readers to stop the existing process.
@@ -191,3 +201,18 @@ When you've finished the exercise in GitHub, return here for:
 
 # Next unit: Summary
 [Previous](https://skillable-program-lab-development.github.io/MS_3P_Events2027/CodeMash2027/advanced-github-copilot/4-applied-copilot-techniques) &nbsp;&nbsp;&nbsp;&nbsp; **[Next](https://skillable-program-lab-development.github.io/MS_3P_Events2027/CodeMash2027/advanced-github-copilot/6-summary)**
+
+<style>
+  .copy { cursor: pointer; }
+  .copy.copied { outline: 2px solid #2ea043; }
+</style>
+<script>
+  document.addEventListener('click', e => {
+    const el = e.target.closest('.copy');
+    if (!el) return;
+    navigator.clipboard.writeText(el.innerText.trim()).then(() => {
+      el.classList.add('copied');
+      setTimeout(() => el.classList.remove('copied'), 1200);
+    });
+  });
+</script>
