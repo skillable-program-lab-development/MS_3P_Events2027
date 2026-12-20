@@ -36,4 +36,4 @@ After successfully finishing this module, you'll be capable of using interactive
 - Basic comprehension of Git and GitHub Fundamentals and running basic `git` commands like `git add` and `git push`.
 - A [GitHub account](https://github.com/login) with access to GitHub Copilot in VS Code. Copilot Free can be used within its available usage allowance. Organization-managed accounts must have the required features enabled by their administrator.
 # Next unit: Advanced GitHub Copilot features
-**[Next](https://github.com/skillable-program-lab-development/MS_3P_Events2027/blob/main/CodeMash2027/advanced-github-copilot/2-advanced-github-copilot-features)**
+**[Next](https://skillable-program-lab-development.github.io/MS_3P_Events2027/CodeMash2027/advanced-github-copilot/2-advanced-github-copilot-features)**
