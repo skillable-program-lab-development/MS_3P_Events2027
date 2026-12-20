@@ -1,4 +1,4 @@
-Unit 3 / 7
+Unit 3 / 6
 
 # Exercise - Set up GitHub Copilot to work with Visual Studio Code
 
