@@ -3,7 +3,7 @@ Unit 4 / 6
 # Applied GitHub Copilot techniques
 
 <!--:::image type="content" source="../media/04-applied-copilot-techniques.svg" alt-text="Diagram providing an overview of the important concepts in this unit.":::-->
-![04-applied-copilot-techniques.png](../media/04-applied-copilot-techniques.png)
+![04-applied-copilot-techniques.png](./media/04-applied-copilot-techniques.png)
 
 In previous units, we showed how to set up Copilot and mentioned how it can make you faster as a developer starting to write code.
 
