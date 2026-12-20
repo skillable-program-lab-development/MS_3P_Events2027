@@ -1,4 +1,4 @@
-Unit 4 / 7
+Unit 4 / 6
 
 # Applied GitHub Copilot techniques
 
