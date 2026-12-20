@@ -55,7 +55,7 @@ The exercise consists of the following activities:
 1. Start a web browser and navigate to the exercise page: [Set up GitHub Copilot to work with Visual Studio Code](https://learn.microsoft.com/en-us/training/modules/advanced-github-copilot/3-exercise-setup?ns-enrollment-type=learningpath&ns-enrollment-id=learn.github-copilot)
 -->
 
-1. Start a web browser and navigate to the exercise page: **Set up GitHub Copilot to work with Visual Studio Code** at `https://skillable-program-lab-development.github.io/MS_3P_Events2027/CodeMash2027/advanced-github-copilot/includes/3-exercise-setup`
+1. Start a web browser and navigate to the exercise page: **Set up GitHub Copilot to work with Visual Studio Code** at `https://skillable-program-lab-development.github.io/MS_3P_Events2027/CodeMash2027/advanced-github-copilot/3-exercise-setup`
 
 1. On the exercise page, select the **Start the exercise on GitHub** button to begin.
 
