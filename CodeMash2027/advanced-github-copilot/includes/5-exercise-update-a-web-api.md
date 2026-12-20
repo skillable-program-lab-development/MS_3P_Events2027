@@ -1,4 +1,4 @@
-Unit 5 / 7
+Unit 5 / 6
 
 # Exercise - Update a web API with GitHub Copilot
 
