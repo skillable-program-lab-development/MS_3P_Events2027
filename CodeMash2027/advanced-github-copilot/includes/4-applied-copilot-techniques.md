@@ -91,4 +91,4 @@ If you're stuck or not getting the results you want, then you can reword the pro
 > Copilot can use editor context and retrieve relevant project content, but opening files doesn't guarantee that all their contents are included. Check the supplied context and confirm generated claims against your source.
 
 # Next unit: Exercise - Update a web API with GitHub Copilot
-[Previous](https://github.com/skillable-program-lab-development/MS_3P_Events2027/blob/main/CodeMash2027/advanced-github-copilot/3-exercise-setup.md) &nbsp;&nbsp;&nbsp;&nbsp; **[Next](https://github.com/skillable-program-lab-development/MS_3P_Events2027/blob/main/CodeMash2027/advanced-github-copilot/5-exercise-update-a-web-api.md)**
+[Previous](https://github.com/skillable-program-lab-development/MS_3P_Events2027/blob/main/CodeMash2027/advanced-github-copilot/3-exercise-setup) &nbsp;&nbsp;&nbsp;&nbsp; **[Next](https://github.com/skillable-program-lab-development/MS_3P_Events2027/blob/main/CodeMash2027/advanced-github-copilot/5-exercise-update-a-web-api)**
