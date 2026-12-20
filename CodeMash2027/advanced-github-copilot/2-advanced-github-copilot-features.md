@@ -41,7 +41,9 @@ Review the plan before you implement it. When Copilot presents a **Review Plan**
 
 To request corrections, add feedback and select **Submit Feedback**. Review the revised plan before approving it. Select **Approve Plan Only** to keep the plan without starting implementation, or **Implement Plan** when you're ready for the agent to make the changes in the current session.
 
-> [!IMPORTANT]
+<!-- [!IMPORTANT]-->
+> **IMPORTANT**  
+>
 > **Implement Plan** starts implementation. Plan approval and tool permissions are separate decisions, so review the session's permissions first. After implementation, inspect the changes and run the tests. For this module's exercise, choose **Approve Plan Only**, then implement the route with inline chat as instructed.
 
 ## Choose the right agent
