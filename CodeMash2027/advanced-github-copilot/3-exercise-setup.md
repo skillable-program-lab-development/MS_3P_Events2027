@@ -13,6 +13,7 @@ First, launch the Codespaces environment, which comes preconfigured with the Git
 
 <!-- [!IMPORTANT]-->
 > **IMPORTANT**  
+>
 > Personal GitHub Free accounts include 120 Codespaces core-hours and 15 GB-month of storage each month. On a two-core machine, 120 core-hours is 60 hours of running time, provided you haven't used any of that allowance elsewhere. Personal GitHub Pro accounts have a different allowance. Organization and enterprise plans don't include a free Codespaces quota.
 
 The [Codespaces billing documentation](https://docs.github.com/en/billing/concepts/product-billing/github-codespaces) describes current allowances and charges. After reviewing your account's settings, create the environment:
@@ -43,6 +44,7 @@ The launch link opens a codespace associated with the provided repository. If yo
 
 <!-- [!IMPORTANT]-->
 > **IMPORTANT**  
+>
 > This lab is using a GitHub Enterprise user account. This account includes GitHub Copilot already enabled. The following information relates more specifically to a personal GitHub user account.
 
 In VS Code, hover over the Copilot icon in the Status Bar, select **Use AI Features**, and follow the sign-in prompts using the GitHub account that has your Copilot access. If you don't have access yet, enable Copilot Free or use an eligible plan provided by your organization. Select **Chat** in the title bar, then **Open Chat**, and confirm that you can send a request before continuing.
