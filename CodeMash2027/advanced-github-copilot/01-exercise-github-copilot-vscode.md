@@ -63,7 +63,7 @@ The exercise consists of the following activities:
 
 1. Work through each step, learning how to effectively use GitHub Copilot in your development workflow.
 
-1. When you finish, return to the module for a knowledge check and completion badge.
+1. When you finish, advance to the next page for a knowledge check.
 
 ## What you've learned
 
