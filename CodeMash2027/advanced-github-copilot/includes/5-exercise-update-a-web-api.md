@@ -186,4 +186,4 @@ When you've finished the exercise in GitHub, return here for:
 > <img src="../media/Green-check-mark.png" width="16" height="16"> A badge for completing this module
 
 # Next unit: Module assessment
-[Previous](https://github.com/skillable-program-lab-development/MS_3P_Events2027/blob/main/CodeMash2027/advanced-github-copilot/4-applied-copilot-techniques) &nbsp;&nbsp;&nbsp;&nbsp; **[Next](https://github.com/skillable-program-lab-development/MS_3P_Events2027/blob/main/CodeMash2027/advanced-github-copilot/7-summary)**
+[Previous](https://skillable-program-lab-development.github.io/MS_3P_Events2027/CodeMash2027/advanced-github-copilot/4-applied-copilot-techniques) &nbsp;&nbsp;&nbsp;&nbsp; **[Next](https://skillable-program-lab-development.github.io/MS_3P_Events2027/CodeMash2027/advanced-github-copilot/7-summary)**
