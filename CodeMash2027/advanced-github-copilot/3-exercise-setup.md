@@ -30,15 +30,9 @@ The [Codespaces billing documentation](https://docs.github.com/en/billing/concep
 
 1. In a new browser tab open the codespace with the preconfigured environment 
 
-    **[https://github.com/codespaces/new/Skillable-Events/mslearn-advanced-copilot-main?azure-portal=true](https://github.com/codespaces/new/Skillable-Events/mslearn-advanced-copilot-main?azure-portal=true){:target="_blank" rel="noopener"}**
+    > **[https://github.com/codespaces/new/Skillable-Events/mslearn-advanced-copilot-main?azure-portal=true](https://github.com/codespaces/new/Skillable-Events/mslearn-advanced-copilot-main?azure-portal=true){:target="_blank" rel="noopener"}**
 
     > **Note**: In the Simple Browser popout, if you see a message indicating "You are about to access a development port served by someone's codespace" navigate down the Simple Browser and select **Continue** to confirm the trust relationship.
-
-<!--
-    ```
-    https://github.com/codespaces/new/Skillable-Events/mslearn-advanced-copilot-main?azure-portal=true
-    ```
--->
 
 1. On the **Create codespace** page, review the configuration settings, then select **Create new codespace**.
 
