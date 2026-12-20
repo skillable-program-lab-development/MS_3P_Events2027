@@ -73,17 +73,28 @@ The server is normally already running. Don't start a second copy on port 8000. 
 
 After the previous server has stopped, run this recovery command from the repository root in the Codespace:
 
-    <span onclick="navigator.clipboard.writeText('/home/vscode/venv/bin/python -m uvicorn main:app --host 0.0.0.0 --port 8000 --reload')" style="cursor:pointer; color:blue;">
-      /home/vscode/venv/bin/python -m uvicorn main:app --host 0.0.0.0 --port 8000 --reload
-    </span>
-
-<!--
 ```bash
 /home/vscode/venv/bin/python -m uvicorn main:app --host 0.0.0.0 --port 8000 --reload
 ```
--->
+{: .copy}
 
 Use the forwarded application URL in your browser, not your own computer's `localhost:8000`. For more information, see [forwarding ports in your codespace](https://docs.github.com/en/codespaces/developing-in-a-codespace/forwarding-ports-in-your-codespace).
 
 # Next unit: Applied GitHub Copilot techniques
 [Previous](https://skillable-program-lab-development.github.io/MS_3P_Events2027/CodeMash2027/advanced-github-copilot/2-advanced-github-copilot-features) &nbsp;&nbsp;&nbsp;&nbsp; **[Next](https://skillable-program-lab-development.github.io/MS_3P_Events2027/CodeMash2027/advanced-github-copilot/4-applied-copilot-techniques)**
+
+
+<style>
+  .copy { cursor: pointer; }
+  .copy.copied { outline: 2px solid #2ea043; }
+</style>
+<script>
+  document.addEventListener('click', e => {
+    const el = e.target.closest('.copy');
+    if (!el) return;
+    navigator.clipboard.writeText(el.innerText.trim()).then(() => {
+      el.classList.add('copied');
+      setTimeout(() => el.classList.remove('copied'), 1200);
+    });
+  });
+</script>
