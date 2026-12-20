@@ -1,4 +1,4 @@
-Unit 1 / 7
+Unit 1 / 6
 
 <!-- [!VIDEO https://learn-video.azurefd.net/vod/player?id=af6c0065-a7b5-4a2e-9c60-fa5a4ebf5fc1]-->
 
