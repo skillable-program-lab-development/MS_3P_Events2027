@@ -24,12 +24,14 @@ with open("file.txt", "r") as file:
     # Read the file and print the content
     contents = file.read
 ```
+{: .copy}
 
 Select the code, and then press **Ctrl+I** on Windows or **Command+I** on macOS, or select **Chat** > **Open Inline Chat**. If the shortcut opens **Ask in Chat** instead, the file is part of an active chat editing session, so use a file outside that session. Ask GitHub Copilot to fix the code:
 
 ```text
 Fix the selected code so it reads the file contents and prints them.
 ```
+{: .copy}
 
 Check that Copilot's suggestion addresses the actual bug. The expression `file.read` refers to the method without calling it, so `contents` holds the method rather than the text of the file. Call `file.read()` to obtain the contents, and then print the returned value. There's no typo in the method name. The corrected code looks like this:
 
@@ -38,6 +40,7 @@ with open("file.txt", "r") as file:
     contents = file.read()
     print(contents)
 ```
+{: .copy}
 
 When you run the corrected code, it prints the line of text from `file.txt`.
 
@@ -58,12 +61,14 @@ Copilot can search your project for relevant code, but this doesn't mean every f
    ```text
    Explain how this API loads weather data and how its routes use the region, city, and month keys. Identify the existing tests. Don't change files.
    ```
+   {: .copy}
 
 Explicit context also helps when a request depends on several files. Imagine you need to package your project using a Dockerfile. A Dockerfile is a special file that needs to have specific instructions to package your project. Before you ask for one, attach `requirements.txt` and `main.py` so that the response can reflect the project's actual dependencies and application code. Then, with **Ask** selected, enter a prompt like this one:
 
 ```text
 I need to create a Dockerfile for this project. Using the attached requirements.txt and main.py, can you generate one that will help me package it?
 ```
+{: .copy}
 
 You'll get a response back that explains the steps to create a _Dockerfile_ for your project, along with some explanation on what the steps of the file are going to do.
 
@@ -72,6 +77,7 @@ As always, if the suggestions aren't exactly what you're looking for, you can re
 ```text
 Help me create a Dockerfile to package this project, but make sure you're using a virtual environment for Python.
 ```
+{: .copy}
 
 Treat the response as a proposal to inspect, not proof that the generated image runs. This example shows how context shapes a response. You don't need to create, build, or deploy a container for this module.
 
@@ -84,6 +90,7 @@ Explain the failure in the test output below. Identify the relevant code and sug
 
 <paste the test command and its complete output here>
 ```
+{: .copy}
 
 If you're stuck or not getting the results you want, then you can reword the prompt or start writing code for Copilot to autocomplete.
 
@@ -94,3 +101,18 @@ If you're stuck or not getting the results you want, then you can reword the pro
 
 # Next unit: Exercise - Update a web API with GitHub Copilot
 [Previous](https://skillable-program-lab-development.github.io/MS_3P_Events2027/CodeMash2027/advanced-github-copilot/3-exercise-setup) &nbsp;&nbsp;&nbsp;&nbsp; **[Next](https://skillable-program-lab-development.github.io/MS_3P_Events2027/CodeMash2027/advanced-github-copilot/5-exercise-update-a-web-api)**
+
+<style>
+  .copy { cursor: pointer; }
+  .copy.copied { outline: 2px solid #2ea043; }
+</style>
+<script>
+  document.addEventListener('click', e => {
+    const el = e.target.closest('.copy');
+    if (!el) return;
+    navigator.clipboard.writeText(el.innerText.trim()).then(() => {
+      el.classList.add('copied');
+      setTimeout(() => el.classList.remove('copied'), 1200);
+    });
+  });
+</script>
