@@ -1,4 +1,4 @@
-Unit 2 / 7
+Unit 2 / 6
 
 # Advanced GitHub Copilot features
 
